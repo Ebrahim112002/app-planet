@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+/* @layer base {
+  body {
+    @apply bg-[#262626] text-white;
+  }
+} */
