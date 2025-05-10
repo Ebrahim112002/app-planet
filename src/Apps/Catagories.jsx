@@ -2,6 +2,7 @@ import React from 'react';
 import Productivity from './Productivity/Productivity';
 import Education from './Education/Education';
 import Gaming from './Gaming/Gaming';
+import HealthJson from './Health/HealthJson';
 
 const Catagories = () => {
     return (
@@ -10,6 +11,7 @@ const Catagories = () => {
             <Productivity></Productivity>
             <Education></Education>
             <Gaming></Gaming>
+            <HealthJson></HealthJson>
         </div>
     );
 };

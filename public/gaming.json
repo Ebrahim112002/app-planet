@@ -1,155 +1,154 @@
 [
-    {
-      "id": "game001",
-      "name": "Galaxy Dash",
-      "developer": "StarPlay Studios",
-      "thumbnail": "https://i.ibb.co/Z6BMp8Q/image.png",
-      "banner": "https://i.ibb.co/Z6BMp8Q/image.png",
-      "downloads": 2500000,
-      "category": "Games",
-      "rating": 4.7,
-      "description": "Blast through galaxies in this high-speed endless runner. Dodge meteors, collect power-ups, and upgrade your ship!",
-      "features": ["Endless gameplay", "Space-themed upgrades", "Global leaderboards"],
-      "reviews": [
-        {
-          "user": "astro_blazer",
-          "rating": 5,
-          "comment": "Fast-paced and addictive! The graphics are stunning."
-        }
-      ]
-    },
-    {
-      "id": "game002",
-      "name": "Castle Clashers",
-      "developer": "EpicByte",
-      "thumbnail": "https://i.ibb.co/BKjqgLh/image.png",
-      "banner": "https://i.ibb.co/BKjqgLh/image.png",
-      "downloads": 1400000,
-      "category": "Games",
-      "rating": 4.4,
-      "description": "Defend your kingdom and launch attacks on rival castles. Build, battle, and conquer!",
-      "features": ["Multiplayer PvP", "Custom castle designs", "Special hero powers"],
-      "reviews": [
-        {
-          "user": "warrior_ken",
-          "rating": 4.5,
-          "comment": "Fun and strategic. Great for competitive players."
-        }
-      ]
-    },
-    {
-      "id": "game003",
-      "name": "Jungle Jumper",
-      "developer": "LeapCraft Games",
-      "thumbnail": "https://i.ibb.co/7dhs5yR/image.png",
-      "banner": "https://i.ibb.co/7dhs5yR/image.png",
-      "downloads": 900000,
-      "category": "Games",
-      "rating": 4.3,
-      "description": "Leap from vine to vine, dodge wild animals, and explore deep jungles in this action platformer.",
-      "features": ["Endless jump challenge", "Unlockable animals", "Vibrant levels"],
-      "reviews": [
-        {
-          "user": "monkey_hopper",
-          "rating": 4,
-          "comment": "Great time killer. Super cute animations!"
-        }
-      ]
-    },
-    {
-      "id": "game004",
-      "name": "Zombie Zoners",
-      "developer": "DeadPixel Labs",
-      "thumbnail": "https://i.ibb.co/7tH26Fj/image.png",
-      "banner": "https://i.ibb.co/7tH26Fj/image.png",
-      "downloads": 1800000,
-      "category": "Games",
-      "rating": 4.6,
-      "description": "Survive wave after wave of zombies. Craft weapons, build barricades, and team up in survival mode!",
-      "features": ["Co-op mode", "Weapon crafting", "Zombie boss fights"],
-      "reviews": [
-        {
-          "user": "survivor_jess",
-          "rating": 5,
-          "comment": "Absolutely thrilling! Love the multiplayer mode."
-        }
-      ]
-    },
-    {
-      "id": "game005",
-      "name": "Puzzle Portal",
-      "developer": "LogicLoops",
-      "thumbnail": "https://i.ibb.co/FkDPD2v/image.png",
-      "banner": "https://i.ibb.co/FkDPD2v/image.png",
-      "downloads": 620000,
-      "category": "Games",
-      "rating": 4.5,
-      "description": "Travel through portals and solve mind-bending puzzles in this beautifully designed logic game.",
-      "features": ["150+ levels", "Time challenge mode", "Relaxing soundtrack"],
-      "reviews": [
-        {
-          "user": "brainwavez",
-          "rating": 4.8,
-          "comment": "Challenging and calming at the same time!"
-        }
-      ]
-    },
-    {
-      "id": "game006",
-      "name": "Speed Kart X",
-      "developer": "TorqueTrack",
-      "thumbnail": "https://i.ibb.co/HD72W5X/image.png",
-      "banner": "https://i.ibb.co/HD72W5X/image.png",
-      "downloads": 3000000,
-      "category": "Games",
-      "rating": 4.9,
-      "description": "Race through wild tracks with power-ups and tricks. Compete with friends in intense kart battles!",
-      "features": ["Online multiplayer", "Turbo boosts", "Customizable karts"],
-      "reviews": [
-        {
-          "user": "kart_king",
-          "rating": 5,
-          "comment": "Hands down the best racing game on mobile!"
-        }
-      ]
-    },
-    {
-      "id": "game007",
-      "name": "Shadow Ninja",
-      "developer": "BladeGames",
-      "thumbnail": "https://i.ibb.co/MxwzTZs/image.png",
-      "banner": "https://i.ibb.co/MxwzTZs/image.png",
-      "downloads": 1100000,
-      "category": "Games",
-      "rating": 4.4,
-      "description": "Become the ultimate stealth warrior in this action-packed ninja adventure. Silence your enemies with precision.",
-      "features": ["Stealth mechanics", "Silent takedowns", "Boss battles"],
-      "reviews": [
-        {
-          "user": "silent_blade",
-          "rating": 4.5,
-          "comment": "Love the stealth aspect. Feels like a console game!"
-        }
-      ]
-    },
-    {
-      "id": "game008",
-      "name": "Bubble Blast Mania",
-      "developer": "ColorBurst Games",
-      "thumbnail": "https://i.ibb.co/r2RVcz0/image.png",
-      "banner": "https://i.ibb.co/r2RVcz0/image.png",
-      "downloads": 2200000,
-      "category": "Games",
-      "rating": 4.2,
-      "description": "Match and pop colorful bubbles in this fun and addictive casual puzzle game.",
-      "features": ["Over 1000 levels", "Power boosters", "Daily rewards"],
-      "reviews": [
-        {
-          "user": "bubblequeen",
-          "rating": 4.2,
-          "comment": "So relaxing! I play it every night before bed."
-        }
-      ]
-    }
-  ]
-  
+  {
+    "id": "game001",
+    "name": "Galaxy Dash",
+    "developer": "StarPlay Studios",
+    "thumbnail": "https://i.ibb.co.com/Z6BMp8QR/image.png",
+    "banner": "https://i.ibb.co.com/Z6BMp8QR/image.png",
+    "downloads": 2500000,
+    "category": "Games",
+    "rating": 4.7,
+    "description": "Blast through galaxies in this high-speed endless runner. Dodge meteors, collect power-ups, and upgrade your ship!",
+    "features": ["Endless gameplay", "Space-themed upgrades", "Global leaderboards"],
+    "reviews": [
+      {
+        "user": "astro_blazer",
+        "rating": 5,
+        "comment": "Fast-paced and addictive! The graphics are stunning."
+      }
+    ]
+  },
+  {
+    "id": "game002",
+    "name": "Castle Clashers",
+    "developer": "EpicByte",
+    "thumbnail": "https://i.ibb.co.com/BKjqgLhv/image.png",
+    "banner": "https://i.ibb.co.com/BKjqgLhv/image.png",
+    "downloads": 1400000,
+    "category": "Games",
+    "rating": 4.4,
+    "description": "Defend your kingdom and launch attacks on rival castles. Build, battle, and conquer!",
+    "features": ["Multiplayer PvP", "Custom castle designs", "Special hero powers"],
+    "reviews": [
+      {
+        "user": "warrior_ken",
+        "rating": 4.5,
+        "comment": "Fun and strategic. Great for competitive players."
+      }
+    ]
+  },
+  {
+    "id": "game003",
+    "name": "Jungle Jumper",
+    "developer": "LeapCraft Games",
+    "thumbnail": "https://i.ibb.co.com/7dhs5yRK/image.png",
+    "banner": "https://i.ibb.co.com/7dhs5yRK/image.png",
+    "downloads": 900000,
+    "category": "Games",
+    "rating": 4.3,
+    "description": "Leap from vine to vine, dodge wild animals, and explore deep jungles in this action platformer.",
+    "features": ["Endless jump challenge", "Unlockable animals", "Vibrant levels"],
+    "reviews": [
+      {
+        "user": "monkey_hopper",
+        "rating": 4,
+        "comment": "Great time killer. Super cute animations!"
+      }
+    ]
+  },
+  {
+    "id": "game004",
+    "name": "Zombie Zoners",
+    "developer": "DeadPixel Labs",
+    "thumbnail": "https://i.ibb.co.com/7tH26Fjz/image.png",
+    "banner": "https://i.ibb.co.com/7tH26Fjz/image.png",
+    "downloads": 1800000,
+    "category": "Games",
+    "rating": 4.6,
+    "description": "Survive wave after wave of zombies. Craft weapons, build barricades, and team up in survival mode!",
+    "features": ["Co-op mode", "Weapon crafting", "Zombie boss fights"],
+    "reviews": [
+      {
+        "user": "survivor_jess",
+        "rating": 5,
+        "comment": "Absolutely thrilling! Love the multiplayer mode."
+      }
+    ]
+  },
+  {
+    "id": "game005",
+    "name": "Puzzle Portal",
+    "developer": "LogicLoops",
+    "thumbnail": "https://i.ibb.co.com/FkDPD2vF/image.png",
+    "banner": "https://i.ibb.co.com/FkDPD2vF/image.png",
+    "downloads": 620000,
+    "category": "Games",
+    "rating": 4.5,
+    "description": "Travel through portals and solve mind-bending puzzles in this beautifully designed logic game.",
+    "features": ["150+ levels", "Time challenge mode", "Relaxing soundtrack"],
+    "reviews": [
+      {
+        "user": "brainwavez",
+        "rating": 4.8,
+        "comment": "Challenging and calming at the same time!"
+      }
+    ]
+  },
+  {
+    "id": "game006",
+    "name": "Speed Kart X",
+    "developer": "TorqueTrack",
+    "thumbnail": "https://i.ibb.co.com/HD72W5X6/image.png",
+    "banner": "https://i.ibb.co.com/HD72W5X6/image.png",
+    "downloads": 3000000,
+    "category": "Games",
+    "rating": 4.9,
+    "description": "Race through wild tracks with power-ups and tricks. Compete with friends in intense kart battles!",
+    "features": ["Online multiplayer", "Turbo boosts", "Customizable karts"],
+    "reviews": [
+      {
+        "user": "kart_king",
+        "rating": 5,
+        "comment": "Hands down the best racing game on mobile!"
+      }
+    ]
+  },
+  {
+    "id": "game007",
+    "name": "Shadow Ninja",
+    "developer": "BladeGames",
+    "thumbnail": "https://i.ibb.co.com/MxwzTZsp/image.png",
+    "banner": "https://i.ibb.co.com/MxwzTZsp/image.png",
+    "downloads": 1100000,
+    "category": "Games",
+    "rating": 4.4,
+    "description": "Become the ultimate stealth warrior in this action-packed ninja adventure. Silence your enemies with precision.",
+    "features": ["Stealth mechanics", "Silent takedowns", "Boss battles"],
+    "reviews": [
+      {
+        "user": "silent_blade",
+        "rating": 4.5,
+        "comment": "Love the stealth aspect. Feels like a console game!"
+      }
+    ]
+  },
+  {
+    "id": "game008",
+    "name": "Bubble Blast Mania",
+    "developer": "ColorBurst Games",
+    "thumbnail": "https://i.ibb.co.com/r2RVcz0b/image.png",
+    "banner": "https://i.ibb.co.com/r2RVcz0b/image.png",
+    "downloads": 2200000,
+    "category": "Games",
+    "rating": 4.2,
+    "description": "Match and pop colorful bubbles in this fun and addictive casual puzzle game.",
+    "features": ["Over 1000 levels", "Power boosters", "Daily rewards"],
+    "reviews": [
+      {
+        "user": "bubblequeen",
+        "rating": 4.2,
+        "comment": "So relaxing! I play it every night before bed."
+      }
+    ]
+  }
+]
