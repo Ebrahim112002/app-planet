@@ -1,0 +1,155 @@
+[
+    {
+      "id": "health001",
+      "name": "FitTrack Pro",
+      "developer": "HealthCore Labs",
+      "thumbnail": "https://i.ibb.co.com/YVjVZWW/image.png",
+      "banner": "https://i.ibb.co.com/YVjVZWW/image.png",
+      "downloads": 2100000,
+      "category": "Health",
+      "rating": 4.7,
+      "description": "Track your fitness goals with real-time stats, personalized workout plans, and health tips.",
+      "features": ["Custom fitness plans", "Step and calorie tracking", "Weekly health reports"],
+      "reviews": [
+        {
+          "user": "fitlife_ash",
+          "rating": 5,
+          "comment": "Helps me stay motivated and organized!"
+        }
+      ]
+    },
+    {
+      "id": "health002",
+      "name": "MindEase Meditation",
+      "developer": "ZenTech",
+      "thumbnail": "https://i.ibb.co.com/gZw9KW5s/image.png",
+      "banner": "https://i.ibb.co.com/gZw9KW5s/image.png",
+      "downloads": 1500000,
+      "category": "Health",
+      "rating": 4.8,
+      "description": "Reduce stress and improve focus with guided meditations, breathing exercises, and mindfulness tools.",
+      "features": ["Daily meditations", "Sleep stories", "Anxiety relief guides"],
+      "reviews": [
+        {
+          "user": "calmmind",
+          "rating": 5,
+          "comment": "A must-have for mental peace!"
+        }
+      ]
+    },
+    {
+      "id": "health003",
+      "name": "Healthy Bites",
+      "developer": "NutriSmart Apps",
+      "thumbnail": "https://i.ibb.co.com/XfdBV0Cy/image.png",
+      "banner": "https://i.ibb.co.com/XfdBV0Cy/image.png",
+      "downloads": 1250000,
+      "category": "Health",
+      "rating": 4.6,
+      "description": "Get nutritious recipes, meal plans, and calorie insights tailored to your dietary goals.",
+      "features": ["Meal planner", "Calorie counter", "Healthy recipe suggestions"],
+      "reviews": [
+        {
+          "user": "foodlover88",
+          "rating": 4.7,
+          "comment": "Makes healthy eating so simple!"
+        }
+      ]
+    },
+    {
+      "id": "health004",
+      "name": "PulseCheck+",
+      "developer": "MediPlus",
+      "thumbnail": "https://i.ibb.co.com/XkXqcKdJ/image.png",
+      "banner": "https://i.ibb.co.com/XkXqcKdJ/image.png",
+      "downloads": 870000,
+      "category": "Health",
+      "rating": 4.5,
+      "description": "Monitor your heart rate, track irregularities, and get tips for maintaining a healthy heart.",
+      "features": ["Real-time heart tracking", "History logs", "Heart health articles"],
+      "reviews": [
+        {
+          "user": "cardiofan",
+          "rating": 4.6,
+          "comment": "Accurate readings and useful insights."
+        }
+      ]
+    },
+    {
+      "id": "health005",
+      "name": "Water Minder",
+      "developer": "HydroApps",
+      "thumbnail": "https://i.ibb.co.com/NnNj2yf2/image.png",
+      "banner": "https://i.ibb.co.com/NnNj2yf2/image.png",
+      "downloads": 640000,
+      "category": "Health",
+      "rating": 4.4,
+      "description": "Stay hydrated with smart water reminders and hydration tracking suited to your body needs.",
+      "features": ["Smart hydration reminders", "Intake history", "Daily goals"],
+      "reviews": [
+        {
+          "user": "h2ofan",
+          "rating": 4.5,
+          "comment": "Helps me meet my daily hydration target!"
+        }
+      ]
+    },
+    {
+      "id": "health006",
+      "name": "Sleep Cycle Watcher",
+      "developer": "RestEasy Tech",
+      "thumbnail": "https://i.ibb.co.com/6RC7CrFw/image.png",
+      "banner": "https://i.ibb.co.com/6RC7CrFw/image.png",
+      "downloads": 1340000,
+      "category": "Health",
+      "rating": 4.7,
+      "description": "Analyze your sleep quality and wake up at the optimal time with smart alarms.",
+      "features": ["Sleep tracking", "Smart alarms", "Sleep stage analysis"],
+      "reviews": [
+        {
+          "user": "dreamer101",
+          "rating": 4.7,
+          "comment": "Waking up has never been easier!"
+        }
+      ]
+    },
+    {
+      "id": "health007",
+      "name": "YogaFlex",
+      "developer": "BalanceWorks",
+      "thumbnail": "https://i.ibb.co.com/1JsVd65V/image.png",
+      "banner": "https://i.ibb.co.com/1JsVd65V/image.png",
+      "downloads": 980000,
+      "category": "Health",
+      "rating": 4.6,
+      "description": "Enjoy guided yoga routines for all levels to enhance flexibility, strength, and relaxation.",
+      "features": ["Daily yoga flows", "Pose tutorials", "Progress tracking"],
+      "reviews": [
+        {
+          "user": "yogini_mia",
+          "rating": 4.8,
+          "comment": "Clear instructions and calming voice!"
+        }
+      ]
+    },
+    {
+      "id": "health008",
+      "name": "Mood Journal",
+      "developer": "EmoTrack Studio",
+      "thumbnail": "https://i.ibb.co.com/0RZcDFys/image.png",
+      "banner": "https://i.ibb.co.com/0RZcDFys/image.png",
+      "downloads": 750000,
+      "category": "Health",
+      "rating": 4.5,
+      "description": "Track your daily mood, discover patterns, and improve your emotional well-being.",
+      "features": ["Mood tracking calendar", "Emotion tagging", "Therapist-backed suggestions"],
+      "reviews": [
+        {
+          "user": "feelings_finder",
+          "rating": 4.5,
+          "comment": "Really helps me stay self-aware."
+        }
+      ]
+    }
+  ]
+  

@@ -1,0 +1,155 @@
+[
+    {
+      "id": "app001",
+      "name": "FocusMate",
+      "developer": "ZenCore Apps",
+      "thumbnail": "https://i.ibb.co.com/hxHZg06k/image.png",
+      "banner": "https://i.ibb.co.com/hxHZg06k/image.png",
+      "downloads": 1200000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Block distractions, set goals, and stay focused with smart tools built for peak productivity.",
+      "features": ["Pomodoro timer", "Focus sessions", "Daily goals"],
+      "reviews": [
+        {
+          "user": "focus_jay",
+          "rating": 5,
+          "comment": "This app keeps me on track better than any planner!"
+        }
+      ]
+    },
+    {
+      "id": "app002",
+      "name": "TaskPilot",
+      "developer": "PilotWare",
+      "thumbnail": "https://i.ibb.co.com/Tx0RK9r3/image.png",
+      "banner": "https://i.ibb.co.com/Tx0RK9r3/image.png",
+      "downloads": 950000,
+      "category": "Productivity",
+      "rating": 4.4,
+      "description": "An intuitive task manager that helps you stay organized and build powerful habits.",
+      "features": ["Recurring tasks", "Priority flags", "Daily streaks"],
+      "reviews": [
+        {
+          "user": "amy_organized",
+          "rating": 4,
+          "comment": "I use it every day. Simple and effective!"
+        }
+      ]
+    },
+    {
+      "id": "app003",
+      "name": "NoteNest",
+      "developer": "QuickQuill",
+      "thumbnail": "https://i.ibb.co.com/GfJj0FPr/image.png",
+      "banner": "https://i.ibb.co.com/GfJj0FPr/image.png",
+      "downloads": 1500000,
+      "category": "Productivity",
+      "rating": 4.7,
+      "description": "Your smart notebook in the cloud — jot ideas, capture moments, and sync across all devices.",
+      "features": ["Voice notes", "Cloud sync", "Tagging & search"],
+      "reviews": [
+        {
+          "user": "jot_guru",
+          "rating": 5,
+          "comment": "Perfect for students and creators alike!"
+        }
+      ]
+    },
+    {
+      "id": "app004",
+      "name": "TimeCraft",
+      "developer": "ChronoForge Inc.",
+      "thumbnail": "https://i.ibb.co.com/Pbycc3Y/image.png",
+      "banner": "https://i.ibb.co.com/Pbycc3Y/image.png",
+      "downloads": 780000,
+      "category": "Productivity",
+      "rating": 4.3,
+      "description": "Master your time with a planner that bends to your schedule — not the other way around.",
+      "features": ["Custom calendars", "Daily reflections", "Smart reminders"],
+      "reviews": [
+        {
+          "user": "zen_time",
+          "rating": 4.5,
+          "comment": "Very customizable. Helps me plan my chaotic days."
+        }
+      ]
+    },
+    {
+      "id": "app005",
+      "name": "QuickDesk",
+      "developer": "BrightWorks Studio",
+      "thumbnail": "https://i.ibb.co.com/qYX6Qxv5/image.png",
+      "banner": "https://i.ibb.co.com/qYX6Qxv5/image.png",
+      "downloads": 500000,
+      "category": "Productivity",
+      "rating": 4.2,
+      "description": "A minimalist desktop companion to manage tasks, notes, and workflows all in one place.",
+      "features": ["Unified workspace", "Kanban view", "Dark mode"],
+      "reviews": [
+        {
+          "user": "clean_ui_fan",
+          "rating": 4,
+          "comment": "Love the simplicity. Could use more integrations."
+        }
+      ]
+    },
+    {
+      "id": "app006",
+      "name": "Listify Pro",
+      "developer": "ListLab",
+      "thumbnail": "https://i.ibb.co.com/4HrdQbg/image.png",
+      "banner": "https://i.ibb.co.com/4HrdQbg/image.png",
+      "downloads": 640000,
+      "category": "Productivity",
+      "rating": 4.5,
+      "description": "Build smarter to-do lists and track your progress in style.",
+      "features": ["Task groups", "Progress rings", "Custom themes"],
+      "reviews": [
+        {
+          "user": "todo_champ",
+          "rating": 5,
+          "comment": "Feels good to check things off. Super intuitive!"
+        }
+      ]
+    },
+    {
+      "id": "app007",
+      "name": "ZenFlow",
+      "developer": "FlowGenics",
+      "thumbnail": "https://i.ibb.co.com/9ksSnsJ8/image.png",
+      "banner": "https://i.ibb.co.com/9ksSnsJ8/image.png",
+      "downloads": 880000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Achieve deep focus with customizable flow sessions and ambient soundscapes.",
+      "features": ["Focus modes", "Noise blocker", "Analytics dashboard"],
+      "reviews": [
+        {
+          "user": "deepworker",
+          "rating": 4.8,
+          "comment": "It’s my go-to for distraction-free work. Love the sounds!"
+        }
+      ]
+    },
+    {
+      "id": "app008",
+      "name": "WorkHive",
+      "developer": "HiveStack",
+      "thumbnail": "https://i.ibb.co.com/8L7b2ZmT/image.png",
+      "banner": "https://i.ibb.co.com/8L7b2ZmT/image.png",
+      "downloads": 300000,
+      "category": "Productivity",
+      "rating": 4.1,
+      "description": "Collaborate with teammates and organize projects without the clutter.",
+      "features": ["Real-time team boards", "Task assignments", "File sharing"],
+      "reviews": [
+        {
+          "user": "team_lead23",
+          "rating": 4.2,
+          "comment": "Great for small teams and remote workflows."
+        }
+      ]
+    }
+  ]
+  

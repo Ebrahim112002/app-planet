@@ -1,0 +1,155 @@
+[
+    {
+      "id": "edu001",
+      "name": "Math Genius",
+      "developer": "BrightMind Inc.",
+      "thumbnail": "https://i.ibb.co.com/Tx1f3rt8/image.png",
+      "banner": "https://i.ibb.co.com/Tx1f3rt8/image.png",
+      "downloads": 1800000,
+      "category": "Education",
+      "rating": 4.6,
+      "description": "Master math concepts from basic arithmetic to algebra with interactive exercises, challenges, and tutorials.",
+      "features": ["Step-by-step problem solving", "Daily math challenges", "Progress tracking"],
+      "reviews": [
+        {
+          "user": "mathlover98",
+          "rating": 5,
+          "comment": "Makes math fun! Great for daily practice."
+        }
+      ]
+    },
+    {
+      "id": "edu002",
+      "name": "Science Lab AR",
+      "developer": "VisionLearn",
+      "thumbnail": "https://i.ibb.co.com/GQqrTf3D/image.png",
+      "banner": "https://i.ibb.co.com/GQqrTf3D/image.png",
+      "downloads": 950000,
+      "category": "Education",
+      "rating": 4.7,
+      "description": "Explore virtual experiments in physics, chemistry, and biology using augmented reality.",
+      "features": ["AR-based science experiments", "Detailed visualizations", "Interactive lessons"],
+      "reviews": [
+        {
+          "user": "sciencefan123",
+          "rating": 4.8,
+          "comment": "Awesome app! Makes science come alive."
+        }
+      ]
+    },
+    {
+      "id": "edu003",
+      "name": "WordWhiz Vocabulary Builder",
+      "developer": "LexiApps",
+      "thumbnail": "https://i.ibb.co.com/My4hsc6p/image.png",
+      "banner": "https://i.ibb.co.com/My4hsc6p/image.png",
+      "downloads": 1300000,
+      "category": "Education",
+      "rating": 4.5,
+      "description": "Expand your English vocabulary with games, quizzes, and flashcards tailored to your level.",
+      "features": ["Word games", "Customizable levels", "Audio pronunciation"],
+      "reviews": [
+        {
+          "user": "smartbee",
+          "rating": 4.5,
+          "comment": "Really helps with GRE prep. Fun format!"
+        }
+      ]
+    },
+    {
+      "id": "edu004",
+      "name": "History Time Travel",
+      "developer": "TimeTap Studios",
+      "thumbnail": "https://i.ibb.co.com/v63j2YRR/image.png",
+      "banner": "https://i.ibb.co.com/v63j2YRR/image.png",
+      "downloads": 720000,
+      "category": "Education",
+      "rating": 4.4,
+      "description": "Journey through key historical events and figures in this immersive timeline-based learning app.",
+      "features": ["Animated timelines", "Quizzes on each era", "Fun facts"],
+      "reviews": [
+        {
+          "user": "history_buff88",
+          "rating": 4.6,
+          "comment": "Perfect for visual learners. Makes history stick!"
+        }
+      ]
+    },
+    {
+      "id": "edu005",
+      "name": "Daily Coding Drill",
+      "developer": "CodeHatch",
+      "thumbnail": "https://i.ibb.co.com/0Vsc4wsc/image.png",
+      "banner": "https://i.ibb.co.com/0Vsc4wsc/image.png",
+      "downloads": 2100000,
+      "category": "Education",
+      "rating": 4.9,
+      "description": "Solve a new programming problem every day. Great for students and interview prep.",
+      "features": ["Daily challenges", "Multiple languages", "Hints and solutions"],
+      "reviews": [
+        {
+          "user": "dev_daily",
+          "rating": 5,
+          "comment": "Best coding practice app. Clean UI and great problems."
+        }
+      ]
+    },
+    {
+      "id": "edu006",
+      "name": "Language Loop",
+      "developer": "PolyLingo Co.",
+      "thumbnail": "https://i.ibb.co.com/RkMMP97H/image.png",
+      "banner": "https://i.ibb.co.com/RkMMP97H/image.png",
+      "downloads": 2800000,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Learn multiple languages through stories, audio practice, and community chatrooms.",
+      "features": ["Conversational practice", "Gamified lessons", "Real-world vocabulary"],
+      "reviews": [
+        {
+          "user": "wanderlust_john",
+          "rating": 4.9,
+          "comment": "Learning Spanish has never been this fun!"
+        }
+      ]
+    },
+    {
+      "id": "edu007",
+      "name": "MindMap Master",
+      "developer": "ThinkZone",
+      "thumbnail": "https://i.ibb.co.com/Lzq1W24b/image.png",
+      "banner": "https://i.ibb.co.com/Lzq1W24b/image.png",
+      "downloads": 850000,
+      "category": "Education",
+      "rating": 4.3,
+      "description": "Organize ideas and study more effectively with this intuitive mind mapping tool for students.",
+      "features": ["Drag-and-drop mapping", "Color-coded branches", "Cloud sync"],
+      "reviews": [
+        {
+          "user": "notetaker_pro",
+          "rating": 4.4,
+          "comment": "Great for planning essays and projects!"
+        }
+      ]
+    },
+    {
+      "id": "edu008",
+      "name": "QuizQuest",
+      "developer": "Brainify",
+      "thumbnail": "https://i.ibb.co.com/6ctxz3WK/image.png",
+      "banner": "https://i.ibb.co.com/6ctxz3WK/image.png",
+      "downloads": 1600000,
+      "category": "Education",
+      "rating": 4.6,
+      "description": "Test your knowledge across subjects in a fun quiz adventure. Compete with friends for high scores!",
+      "features": ["Multiplayer quiz mode", "Daily trivia", "Educational categories"],
+      "reviews": [
+        {
+          "user": "quizqueen",
+          "rating": 4.7,
+          "comment": "Super addictive and educational at the same time."
+        }
+      ]
+    }
+  ]
+  
