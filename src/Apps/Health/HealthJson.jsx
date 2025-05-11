@@ -1,17 +1,11 @@
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense, useState } from 'react';
 import Health from './Health';
+import { useLoaderData } from 'react-router';
 
 const HealthJson = () => {
-    const [data, setData] = useState([]);
-          
-            useEffect(() => {
-              fetch('/health.json')
-                .then(res => res.json())
-                .then(setData);
-            }, []);
-    
-            console.log(data)
-            const [produc, setProduc] = useState(false)
+     const Data = useLoaderData();
+     const data = Data.Health;
+    const [produc, setProduc] = useState(false)
     
             const displayAllProduc = produc ? data : data.slice(0,4);
             // console.log(data)

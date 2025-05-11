@@ -3,8 +3,8 @@ import { useLoaderData } from 'react-router';
 import Card from './Card';
 
 const Productivity = () => {
-    const data = useLoaderData();
-
+    const Data = useLoaderData();
+     const data = Data.Productivity;
     const [produc, setProduc] = useState(false)
 
     const displayAllProduc = produc ? data : data.slice(0,4);

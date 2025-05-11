@@ -1,16 +1,11 @@
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense,  useState } from 'react';
 import Edu from './Edu';
+import { useLoaderData } from 'react-router';
 
 const Education = () => {
-        const [data, setData] = useState([]);
-      
-        useEffect(() => {
-          fetch('/education.json')
-            .then(res => res.json())
-            .then(setData);
-        }, []);
-
-        console.log(data)
+       const Data = useLoaderData();
+     const data = Data.Education;
+    
         const [produc, setProduc] = useState(false)
 
         const displayAllProduc = produc ? data : data.slice(0,4);

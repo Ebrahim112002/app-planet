@@ -1,14 +1,20 @@
 import React from 'react';
-import { NavLink } from 'react-router';
+import { NavLink, useLocation } from 'react-router';
 
 const Navbar = () => {
+ const location = useLocation();
 
+   const getActive = (path)=>{
+    return location.pathname === path ?
+    'bg-black text-white px-4 py-2 rounded'
+      : 'text-black hover:bg-gray-200 px-4 py-2 rounded';
+   }
     const links = (
         <>
        
-        <NavLink>Apps</NavLink>
+        <NavLink to='/' className={getActive('/')}>Apps</NavLink>
         <NavLink>Thinking</NavLink>
-        <NavLink>My Profile</NavLink>
+        <NavLink to='/profile' className={getActive('/profile')}>My Profile</NavLink>
         </>
     )
 

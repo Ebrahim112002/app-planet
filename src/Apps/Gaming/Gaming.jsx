@@ -1,16 +1,11 @@
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense, useState } from 'react';
 import Game from './Game';
+import { useLoaderData } from 'react-router';
 
 const Gaming = () => {
-     const [data, setData] = useState([]);
-          
-            useEffect(() => {
-              fetch('/gaming.json')
-                .then(res => res.json())
-                .then(setData);
-            }, []);
+    const Data = useLoaderData();
+     const data = Data.Games;
     
-            console.log(data)
             const [produc, setProduc] = useState(false)
     
             const displayAllProduc = produc ? data : data.slice(0,4);

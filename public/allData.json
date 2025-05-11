@@ -1,0 +1,618 @@
+{
+  "Education": [
+    {
+      "id": "edu001",
+      "name": "Math Genius",
+      "developer": "BrightMind Inc.",
+      "thumbnail": "https://i.ibb.co.com/Tx1f3rt8/image.png",
+      "banner": "https://i.ibb.co.com/Tx1f3rt8/image.png",
+      "downloads": 1800000,
+      "category": "Education",
+      "rating": 4.6,
+      "description": "Master math concepts from basic arithmetic to algebra with interactive exercises, challenges, and tutorials.",
+      "features": ["Step-by-step problem solving", "Daily math challenges", "Progress tracking"],
+      "reviews": [
+        {
+          "user": "mathlover98",
+          "rating": 5,
+          "comment": "Makes math fun! Great for daily practice."
+        }
+      ]
+    },
+    {
+      "id": "edu002",
+      "name": "Science Lab AR",
+      "developer": "VisionLearn",
+      "thumbnail": "https://i.ibb.co.com/GQqrTf3D/image.png",
+      "banner": "https://i.ibb.co.com/GQqrTf3D/image.png",
+      "downloads": 950000,
+      "category": "Education",
+      "rating": 4.7,
+      "description": "Explore virtual experiments in physics, chemistry, and biology using augmented reality.",
+      "features": ["AR-based science experiments", "Detailed visualizations", "Interactive lessons"],
+      "reviews": [
+        {
+          "user": "sciencefan123",
+          "rating": 4.8,
+          "comment": "Awesome app! Makes science come alive."
+        }
+      ]
+    },
+    {
+      "id": "edu003",
+      "name": "WordWhiz Vocabulary Builder",
+      "developer": "LexiApps",
+      "thumbnail": "https://i.ibb.co.com/My4hsc6p/image.png",
+      "banner": "https://i.ibb.co.com/My4hsc6p/image.png",
+      "downloads": 1300000,
+      "category": "Education",
+      "rating": 4.5,
+      "description": "Expand your English vocabulary with games, quizzes, and flashcards tailored to your level.",
+      "features": ["Word games", "Customizable levels", "Audio pronunciation"],
+      "reviews": [
+        {
+          "user": "smartbee",
+          "rating": 4.5,
+          "comment": "Really helps with GRE prep. Fun format!"
+        }
+      ]
+    },
+    {
+      "id": "edu004",
+      "name": "History Time Travel",
+      "developer": "TimeTap Studios",
+      "thumbnail": "https://i.ibb.co.com/v63j2YRR/image.png",
+      "banner": "https://i.ibb.co.com/v63j2YRR/image.png",
+      "downloads": 720000,
+      "category": "Education",
+      "rating": 4.4,
+      "description": "Journey through key historical events and figures in this immersive timeline-based learning app.",
+      "features": ["Animated timelines", "Quizzes on each era", "Fun facts"],
+      "reviews": [
+        {
+          "user": "history_buff88",
+          "rating": 4.6,
+          "comment": "Perfect for visual learners. Makes history stick!"
+        }
+      ]
+    },
+    {
+      "id": "edu005",
+      "name": "Daily Coding Drill",
+      "developer": "CodeHatch",
+      "thumbnail": "https://i.ibb.co.com/0Vsc4wsc/image.png",
+      "banner": "https://i.ibb.co.com/0Vsc4wsc/image.png",
+      "downloads": 2100000,
+      "category": "Education",
+      "rating": 4.9,
+      "description": "Solve a new programming problem every day. Great for students and interview prep.",
+      "features": ["Daily challenges", "Multiple languages", "Hints and solutions"],
+      "reviews": [
+        {
+          "user": "dev_daily",
+          "rating": 5,
+          "comment": "Best coding practice app. Clean UI and great problems."
+        }
+      ]
+    },
+    {
+      "id": "edu006",
+      "name": "Language Loop",
+      "developer": "PolyLingo Co.",
+      "thumbnail": "https://i.ibb.co.com/RkMMP97H/image.png",
+      "banner": "https://i.ibb.co.com/RkMMP97H/image.png",
+      "downloads": 2800000,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Learn multiple languages through stories, audio practice, and community chatrooms.",
+      "features": ["Conversational practice", "Gamified lessons", "Real-world vocabulary"],
+      "reviews": [
+        {
+          "user": "wanderlust_john",
+          "rating": 4.9,
+          "comment": "Learning Spanish has never been this fun!"
+        }
+      ]
+    },
+    {
+      "id": "edu007",
+      "name": "MindMap Master",
+      "developer": "ThinkZone",
+      "thumbnail": "https://i.ibb.co.com/Lzq1W24b/image.png",
+      "banner": "https://i.ibb.co.com/Lzq1W24b/image.png",
+      "downloads": 850000,
+      "category": "Education",
+      "rating": 4.3,
+      "description": "Organize ideas and study more effectively with this intuitive mind mapping tool for students.",
+      "features": ["Drag-and-drop mapping", "Color-coded branches", "Cloud sync"],
+      "reviews": [
+        {
+          "user": "notetaker_pro",
+          "rating": 4.4,
+          "comment": "Great for planning essays and projects!"
+        }
+      ]
+    },
+    {
+      "id": "edu008",
+      "name": "QuizQuest",
+      "developer": "Brainify",
+      "thumbnail": "https://i.ibb.co.com/6ctxz3WK/image.png",
+      "banner": "https://i.ibb.co.com/6ctxz3WK/image.png",
+      "downloads": 1600000,
+      "category": "Education",
+      "rating": 4.6,
+      "description": "Test your knowledge across subjects in a fun quiz adventure. Compete with friends for high scores!",
+      "features": ["Multiplayer quiz mode", "Daily trivia", "Educational categories"],
+      "reviews": [
+        {
+          "user": "quizqueen",
+          "rating": 4.7,
+          "comment": "Super addictive and educational at the same time."
+        }
+      ]
+    }
+  ],
+  "Games": [
+    {
+      "id": "game001",
+      "name": "Galaxy Dash",
+      "developer": "StarPlay Studios",
+      "thumbnail": "https://i.ibb.co.com/Z6BMp8QR/image.png",
+      "banner": "https://i.ibb.co.com/Z6BMp8QR/image.png",
+      "downloads": 2500000,
+      "category": "Games",
+      "rating": 4.7,
+      "description": "Blast through galaxies in this high-speed endless runner. Dodge meteors, collect power-ups, and upgrade your ship!",
+      "features": ["Endless gameplay", "Space-themed upgrades", "Global leaderboards"],
+      "reviews": [
+        {
+          "user": "astro_blazer",
+          "rating": 5,
+          "comment": "Fast-paced and addictive! The graphics are stunning."
+        }
+      ]
+    },
+    {
+      "id": "game002",
+      "name": "Castle Clashers",
+      "developer": "EpicByte",
+      "thumbnail": "https://i.ibb.co.com/BKjqgLhv/image.png",
+      "banner": "https://i.ibb.co.com/BKjqgLhv/image.png",
+      "downloads": 1400000,
+      "category": "Games",
+      "rating": 4.4,
+      "description": "Defend your kingdom and launch attacks on rival castles. Build, battle, and conquer!",
+      "features": ["Multiplayer PvP", "Custom castle designs", "Special hero powers"],
+      "reviews": [
+        {
+          "user": "warrior_ken",
+          "rating": 4.5,
+          "comment": "Fun and strategic. Great for competitive players."
+        }
+      ]
+    },
+    {
+      "id": "game003",
+      "name": "Jungle Jumper",
+      "developer": "LeapCraft Games",
+      "thumbnail": "https://i.ibb.co.com/7dhs5yRK/image.png",
+      "banner": "https://i.ibb.co.com/7dhs5yRK/image.png",
+      "downloads": 900000,
+      "category": "Games",
+      "rating": 4.3,
+      "description": "Leap from vine to vine, dodge wild animals, and explore deep jungles in this action platformer.",
+      "features": ["Endless jump challenge", "Unlockable animals", "Vibrant levels"],
+      "reviews": [
+        {
+          "user": "monkey_hopper",
+          "rating": 4,
+          "comment": "Great time killer. Super cute animations!"
+        }
+      ]
+    },
+    {
+      "id": "game004",
+      "name": "Zombie Zoners",
+      "developer": "DeadPixel Labs",
+      "thumbnail": "https://i.ibb.co.com/7tH26Fjz/image.png",
+      "banner": "https://i.ibb.co.com/7tH26Fjz/image.png",
+      "downloads": 1800000,
+      "category": "Games",
+      "rating": 4.6,
+      "description": "Survive wave after wave of zombies. Craft weapons, build barricades, and team up in survival mode!",
+      "features": ["Co-op mode", "Weapon crafting", "Zombie boss fights"],
+      "reviews": [
+        {
+          "user": "survivor_jess",
+          "rating": 5,
+          "comment": "Absolutely thrilling! Love the multiplayer mode."
+        }
+      ]
+    },
+    {
+      "id": "game005",
+      "name": "Puzzle Portal",
+      "developer": "LogicLoops",
+      "thumbnail": "https://i.ibb.co.com/FkDPD2vF/image.png",
+      "banner": "https://i.ibb.co.com/FkDPD2vF/image.png",
+      "downloads": 620000,
+      "category": "Games",
+      "rating": 4.5,
+      "description": "Travel through portals and solve mind-bending puzzles in this beautifully designed logic game.",
+      "features": ["150+ levels", "Time challenge mode", "Relaxing soundtrack"],
+      "reviews": [
+        {
+          "user": "brainwavez",
+          "rating": 4.8,
+          "comment": "Challenging and calming at the same time!"
+        }
+      ]
+    },
+    {
+      "id": "game006",
+      "name": "Speed Kart X",
+      "developer": "TorqueTrack",
+      "thumbnail": "https://i.ibb.co.com/HD72W5X6/image.png",
+      "banner": "https://i.ibb.co.com/HD72W5X6/image.png",
+      "downloads": 3000000,
+      "category": "Games",
+      "rating": 4.9,
+      "description": "Race through wild tracks with power-ups and tricks. Compete with friends in intense kart battles!",
+      "features": ["Online multiplayer", "Turbo boosts", "Customizable karts"],
+      "reviews": [
+        {
+          "user": "kart_king",
+          "rating": 5,
+          "comment": "Hands down the best racing game on mobile!"
+        }
+      ]
+    },
+    {
+      "id": "game007",
+      "name": "Shadow Ninja",
+      "developer": "BladeGames",
+      "thumbnail": "https://i.ibb.co.com/MxwzTZsp/image.png",
+      "banner": "https://i.ibb.co.com/MxwzTZsp/image.png",
+      "downloads": 1100000,
+      "category": "Games",
+      "rating": 4.4,
+      "description": "Become the ultimate stealth warrior in this action-packed ninja adventure. Silence your enemies with precision.",
+      "features": ["Stealth mechanics", "Silent takedowns", "Boss battles"],
+      "reviews": [
+        {
+          "user": "silent_blade",
+          "rating": 4.5,
+          "comment": "Love the stealth aspect. Feels like a console game!"
+        }
+      ]
+    },
+    {
+      "id": "game008",
+      "name": "Bubble Blast Mania",
+      "developer": "ColorBurst Games",
+      "thumbnail": "https://i.ibb.co.com/r2RVcz0b/image.png",
+      "banner": "https://i.ibb.co.com/r2RVcz0b/image.png",
+      "downloads": 2200000,
+      "category": "Games",
+      "rating": 4.2,
+      "description": "Match and pop colorful bubbles in this fun and addictive casual puzzle game.",
+      "features": ["Over 1000 levels", "Power boosters", "Daily rewards"],
+      "reviews": [
+        {
+          "user": "bubblequeen",
+          "rating": 4.2,
+          "comment": "So relaxing! I play it every night before bed."
+        }
+      ]
+    }
+  ],
+  "Health": [
+    {
+      "id": "health001",
+      "name": "FitTrack Pro",
+      "developer": "HealthCore Labs",
+      "thumbnail": "https://i.ibb.co.com/YVjVZWW/image.png",
+      "banner": "https://i.ibb.co.com/YVjVZWW/image.png",
+      "downloads": 2100000,
+      "category": "Health",
+      "rating": 4.7,
+      "description": "Track your fitness goals with real-time stats, personalized workout plans, and health tips.",
+      "features": ["Custom fitness plans", "Step and calorie tracking", "Weekly health reports"],
+      "reviews": [
+        {
+          "user": "fitlife_ash",
+          "rating": 5,
+          "comment": "Helps me stay motivated and organized!"
+        }
+      ]
+    },
+    {
+      "id": "health002",
+      "name": "MindEase Meditation",
+      "developer": "ZenTech",
+      "thumbnail": "https://i.ibb.co.com/gZw9KW5s/image.png",
+      "banner": "https://i.ibb.co.com/gZw9KW5s/image.png",
+      "downloads": 1500000,
+      "category": "Health",
+      "rating": 4.8,
+      "description": "Reduce stress and improve focus with guided meditations, breathing exercises, and mindfulness tools.",
+      "features": ["Daily meditations", "Sleep stories", "Anxiety relief guides"],
+      "reviews": [
+        {
+          "user": "calmmind",
+          "rating": 5,
+          "comment": "A must-have for mental peace!"
+        }
+      ]
+    },
+    {
+      "id": "health003",
+      "name": "Healthy Bites",
+      "developer": "NutriSmart Apps",
+      "thumbnail": "https://i.ibb.co.com/XfdBV0Cy/image.png",
+      "banner": "https://i.ibb.co.com/XfdBV0Cy/image.png",
+      "downloads": 1250000,
+      "category": "Health",
+      "rating": 4.6,
+      "description": "Get nutritious recipes, meal plans, and calorie insights tailored to your dietary goals.",
+      "features": ["Meal planner", "Calorie counter", "Healthy recipe suggestions"],
+      "reviews": [
+        {
+          "user": "foodlover88",
+          "rating": 4.7,
+          "comment": "Makes healthy eating so simple!"
+        }
+      ]
+    },
+    {
+      "id": "health004",
+      "name": "PulseCheck+",
+      "developer": "MediPlus",
+      "thumbnail": "https://i.ibb.co.com/XkXqcKdJ/image.png",
+      "banner": "https://i.ibb.co.com/XkXqcKdJ/image.png",
+      "downloads": 870000,
+      "category": "Health",
+      "rating": 4.5,
+      "description": "Monitor your heart rate, track irregularities, and get tips for maintaining a healthy heart.",
+      "features": ["Real-time heart tracking", "History logs", "Heart health articles"],
+      "reviews": [
+        {
+          "user": "cardiofan",
+          "rating": 4.6,
+          "comment": "Accurate readings and useful insights."
+        }
+      ]
+    },
+    {
+      "id": "health005",
+      "name": "Water Minder",
+      "developer": "HydroApps",
+      "thumbnail": "https://i.ibb.co.com/NnNj2yf2/image.png",
+      "banner": "https://i.ibb.co.com/NnNj2yf2/image.png",
+      "downloads": 640000,
+      "category": "Health",
+      "rating": 4.4,
+      "description": "Stay hydrated with smart water reminders and hydration tracking suited to your body needs.",
+      "features": ["Smart hydration reminders", "Intake history", "Daily goals"],
+      "reviews": [
+        {
+          "user": "h2ofan",
+          "rating": 4.5,
+          "comment": "Helps me meet my daily hydration target!"
+        }
+      ]
+    },
+    {
+      "id": "health006",
+      "name": "Sleep Cycle Watcher",
+      "developer": "RestEasy Tech",
+      "thumbnail": "https://i.ibb.co.com/6RC7CrFw/image.png",
+      "banner": "https://i.ibb.co.com/6RC7CrFw/image.png",
+      "downloads": 1340000,
+      "category": "Health",
+      "rating": 4.7,
+      "description": "Analyze your sleep quality and wake up at the optimal time with smart alarms.",
+      "features": ["Sleep tracking", "Smart alarms", "Sleep stage analysis"],
+      "reviews": [
+        {
+          "user": "dreamer101",
+          "rating": 4.7,
+          "comment": "Waking up has never been easier!"
+        }
+      ]
+    },
+    {
+      "id": "health007",
+      "name": "YogaFlex",
+      "developer": "BalanceWorks",
+      "thumbnail": "https://i.ibb.co.com/1JsVd65V/image.png",
+      "banner": "https://i.ibb.co.com/1JsVd65V/image.png",
+      "downloads": 980000,
+      "category": "Health",
+      "rating": 4.6,
+      "description": "Enjoy guided yoga routines for all levels to enhance flexibility, strength, and relaxation.",
+      "features": ["Daily yoga flows", "Pose tutorials", "Progress tracking"],
+      "reviews": [
+        {
+          "user": "yogini_mia",
+          "rating": 4.8,
+          "comment": "Clear instructions and calming voice!"
+        }
+      ]
+    },
+    {
+      "id": "health008",
+      "name": "Mood Journal",
+      "developer": "EmoTrack Studio",
+      "thumbnail": "https://i.ibb.co.com/0RZcDFys/image.png",
+      "banner": "https://i.ibb.co.com/0RZcDFys/image.png",
+      "downloads": 750000,
+      "category": "Health",
+      "rating": 4.5,
+      "description": "Track your daily mood, discover patterns, and improve your emotional well-being.",
+      "features": ["Mood tracking calendar", "Emotion tagging", "Therapist-backed suggestions"],
+      "reviews": [
+        {
+          "user": "feelings_finder",
+          "rating": 4.5,
+          "comment": "Really helps me stay self-aware."
+        }
+      ]
+    }
+  ],
+  "Productivity": [
+    {
+      "id": "app001",
+      "name": "FocusMate",
+      "developer": "ZenCore Apps",
+      "thumbnail": "https://i.ibb.co.com/hxHZg06k/image.png",
+      "banner": "https://i.ibb.co.com/hxHZg06k/image.png",
+      "downloads": 1200000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Block distractions, set goals, and stay focused with smart tools built for peak productivity.",
+      "features": ["Pomodoro timer", "Focus sessions", "Daily goals"],
+      "reviews": [
+        {
+          "user": "focus_jay",
+          "rating": 5,
+          "comment": "This app keeps me on track better than any planner!"
+        }
+      ]
+    },
+    {
+      "id": "app002",
+      "name": "TaskPilot",
+      "developer": "PilotWare",
+      "thumbnail": "https://i.ibb.co.com/Tx0RK9r3/image.png",
+      "banner": "https://i.ibb.co.com/Tx0RK9r3/image.png",
+      "downloads": 950000,
+      "category": "Productivity",
+      "rating": 4.4,
+      "description": "An intuitive task manager that helps you stay organized and build powerful habits.",
+      "features": ["Recurring tasks", "Priority flags", "Daily streaks"],
+      "reviews": [
+        {
+          "user": "amy_organized",
+          "rating": 4,
+          "comment": "I use it every day. Simple and effective!"
+        }
+      ]
+    },
+    {
+      "id": "app003",
+      "name": "NoteNest",
+      "developer": "QuickQuill",
+      "thumbnail": "https://i.ibb.co.com/GfJj0FPr/image.png",
+      "banner": "https://i.ibb.co.com/GfJj0FPr/image.png",
+      "downloads": 1500000,
+      "category": "Productivity",
+      "rating": 4.7,
+      "description": "Your smart notebook in the cloud — jot ideas, capture moments, and sync across all devices.",
+      "features": ["Voice notes", "Cloud sync", "Tagging & search"],
+      "reviews": [
+        {
+          "user": "jot_guru",
+          "rating": 5,
+          "comment": "Perfect for students and creators alike!"
+        }
+      ]
+    },
+    {
+      "id": "app004",
+      "name": "TimeCraft",
+      "developer": "ChronoForge Inc.",
+      "thumbnail": "https://i.ibb.co.com/Pbycc3Y/image.png",
+      "banner": "https://i.ibb.co.com/Pbycc3Y/image.png",
+      "downloads": 780000,
+      "category": "Productivity",
+      "rating": 4.3,
+      "description": "Master your time with a planner that bends to your schedule — not the other way around.",
+      "features": ["Custom calendars", "Daily reflections", "Smart reminders"],
+      "reviews": [
+        {
+          "user": "zen_time",
+          "rating": 4.5,
+          "comment": "Very customizable. Helps me plan my chaotic days."
+        }
+      ]
+    },
+    {
+      "id": "app005",
+      "name": "QuickDesk",
+      "developer": "BrightWorks Studio",
+      "thumbnail": "https://i.ibb.co.com/qYX6Qxv5/image.png",
+      "banner": "https://i.ibb.co.com/qYX6Qxv5/image.png",
+      "downloads": 500000,
+      "category": "Productivity",
+      "rating": 4.2,
+      "description": "A minimalist desktop companion to manage tasks, notes, and workflows all in one place.",
+      "features": ["Unified workspace", "Kanban view", "Dark mode"],
+      "reviews": [
+        {
+          "user": "clean_ui_fan",
+          "rating": 4,
+          "comment": "Love the simplicity. Could use more integrations."
+        }
+      ]
+    },
+    {
+      "id": "app006",
+      "name": "Listify Pro",
+      "developer": "ListLab",
+      "thumbnail": "https://i.ibb.co.com/4HrdQbg/image.png",
+      "banner": "https://i.ibb.co.com/4HrdQbg/image.png",
+      "downloads": 640000,
+      "category": "Productivity",
+      "rating": 4.5,
+      "description": "Build smarter to-do lists and track your progress in style.",
+      "features": ["Task groups", "Progress rings", "Custom themes"],
+      "reviews": [
+        {
+          "user": "todo_champ",
+          "rating": 5,
+          "comment": "Feels good to check things off. Super intuitive!"
+        }
+      ]
+    },
+    {
+      "id": "app007",
+      "name": "ZenFlow",
+      "developer": "FlowGenics",
+      "thumbnail": "https://i.ibb.co.com/9ksSnsJ8/image.png",
+      "banner": "https://i.ibb.co.com/9ksSnsJ8/image.png",
+      "downloads": 880000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Achieve deep focus with customizable flow sessions and ambient soundscapes.",
+      "features": ["Focus modes", "Noise blocker", "Analytics dashboard"],
+      "reviews": [
+        {
+          "user": "deepworker",
+          "rating": 4.8,
+          "comment": "It’s my go-to for distraction-free work. Love the sounds!"
+        }
+      ]
+    },
+    {
+      "id": "app008",
+      "name": "WorkHive",
+      "developer": "HiveStack",
+      "thumbnail": "https://i.ibb.co.com/8L7b2ZmT/image.png",
+      "banner": "https://i.ibb.co.com/8L7b2ZmT/image.png",
+      "downloads": 300000,
+      "category": "Productivity",
+      "rating": 4.1,
+      "description": "Collaborate with teammates and organize projects without the clutter.",
+      "features": ["Real-time team boards", "Task assignments", "File sharing"],
+      "reviews": [
+        {
+          "user": "team_lead23",
+          "rating": 4.2,
+          "comment": "Great for small teams and remote workflows."
+        }
+      ]
+    }
+  ]
+}
