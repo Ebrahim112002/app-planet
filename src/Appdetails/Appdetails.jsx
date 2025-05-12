@@ -64,7 +64,7 @@ const AppDetails = () => {
    
     <div className="card-actions justify-between flex">
       <h1 className='text-md font-medium p-2 rounded-2xl '> {downloads} + <br /> Downloads</h1>
-      <button className="btn btn-lg bg-blue-600 text-white">Downloads</button>
+      <button className="btn btn-lg bg-blue-600 text-white">Install</button>
     </div>
   </div>
 </div>

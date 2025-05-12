@@ -13,7 +13,7 @@ const Navbar = () => {
         <>
        
         <NavLink to='/' className={getActive('/')}>Apps</NavLink>
-        <NavLink>Thinking</NavLink>
+        <NavLink to="/about" className={getActive('/about')}>About us</NavLink>
         <NavLink to='/profile' className={getActive('/profile')}>My Profile</NavLink>
         </>
     )

@@ -8,6 +8,7 @@ import Root from "../Root/Root";
 import Home from "../Home/Home";
 import Appdetails from "../Appdetails/Appdetails";
 import Myprofile from "../Profile/Myprofile";
+import AboutUs from "../About/AboutUs";
 
  export const router = createBrowserRouter([
     {
@@ -19,6 +20,10 @@ import Myprofile from "../Profile/Myprofile";
           path:"/",
           loader:()=>fetch("/public/allData.json"),
           Component:Home
+        },
+        {
+          path:"about",
+          Component:AboutUs
         },
         {
           path:"appdetails/:id",
