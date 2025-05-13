@@ -3,6 +3,7 @@ import { NavLink, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../Provider/Authprovider';
 
 const Navbar = () => {
+  
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -44,9 +45,9 @@ const Navbar = () => {
               {links}
             </ul>
           </div>
-          <div className='flex items-center'>
+          <div className='lg:flex items-center'>
             <img src="https://i.ibb.co.com/Y7rN2G15/rocket.png" alt="" className='size-14' />
-            <div>
+            <div className='hidden lg:flex'>
               <a className="btn btn-ghost text-xl">App-Planet</a>
             </div>
           </div>
@@ -58,27 +59,31 @@ const Navbar = () => {
           </ul>
         </div>
 
-        <div className="navbar-end">
-          {
-            user ?
+         <div className="navbar-end mt-4 lg:mt-0">
+          {user ? (
+            <div className="flex  items-center justify-center gap-4">
+              {/* Profile Image */}
+              <div className="w-10 h-10 rounded-full overflow-hidden border-2 border-purple-600">
+                <img src={user.photoURL} alt="User" className="w-full h-full object-cover" />
+              </div>
 
-              <div className='flex gap-4 items-center'>
-                <button className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg" onClick={() => {
-                 handleLogout();
-                }}>
-                  Log-out
-                </button>
-
-              </div> : <button className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg" onClick={() => {
-                navigate("/login")
-              }}>
-                Log-in
+              <button
+                className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg"
+                onClick={handleLogout}
+              >
+                Log-out
               </button>
-          }
-
-
-
-
+            </div>
+          ) : (
+            <button
+              className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg"
+              onClick={() => {
+                navigate('/login');
+              }}
+            >
+              Log-in
+            </button>
+          )}
         </div>
       </div>
     </div>
