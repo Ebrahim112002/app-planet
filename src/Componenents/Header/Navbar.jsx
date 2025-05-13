@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { use } from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router';
+import { AuthContext } from '../../Provider/Authprovider';
 
 const Navbar = () => {
   const location = useLocation();
@@ -7,8 +8,8 @@ const Navbar = () => {
 
   const getActive = (path) => {
     return location.pathname === path ?
-      'bg-black text-white px-4 py-2 rounded'
-      : 'text-black hover:bg-gray-200 px-4 py-2 rounded';
+      'bg-black text-lg text-white px-4 py-2 rounded'
+      : 'text-black text-xl hover:bg-gray-200 px-4 py-2 rounded';
   }
   const links = (
     <>
@@ -18,6 +19,16 @@ const Navbar = () => {
       <NavLink to='/profile' className={getActive('/profile')}>My Profile</NavLink>
     </>
   )
+  const { user , logOut } = use(AuthContext);
+  const handleLogout=()=>{
+    console.log("user logout")
+    logOut()
+    .then(() => {
+       alert(" Sign-out successful.")
+}).catch((error) => {
+  console.log(error)
+});
+  }
 
   return (
     <div className='w-[90%] mx-auto '>
@@ -38,7 +49,9 @@ const Navbar = () => {
             <div>
               <a className="btn btn-ghost text-xl">App-Planet</a>
             </div>
-
+            <div>
+              {user && user.email}
+            </div>
           </div>
 
         </div>
@@ -49,16 +62,30 @@ const Navbar = () => {
         </div>
 
         <div className="navbar-end">
-          {/* <div className="avatar avatar-online avatar-placeholder">
-  <div className="bg-neutral text-neutral-content w-16 rounded-full">
-    <span className="text-xl">AI</span>
-  </div>
-</div> */}
-          <button className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg" onClick={()=>{
-            navigate("/login")
-          }}>
-            Log-in
-          </button>
+          {
+            user ?
+
+              <div className='flex gap-4 items-center'>
+                <div className="avatar avatar-online avatar-placeholder">
+                  <div className="bg-neutral text-neutral-content w-16 rounded-full">
+                    <span className="text-xl">{user.photo}</span>
+                  </div>
+                </div>
+                <button className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg" onClick={() => {
+                 handleLogout();
+                }}>
+                  Log-out
+                </button>
+
+              </div> : <button className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg" onClick={() => {
+                navigate("/login")
+              }}>
+                Log-in
+              </button>
+          }
+
+
+
 
         </div>
       </div>

@@ -1,15 +1,34 @@
-import React from 'react';
+import React, { use } from 'react';
 import { Link } from 'react-router';
+import { AuthContext } from '../Provider/Authprovider';
 
 const Login = () => {
+const {signIn } = use(AuthContext)
+  const handleLogin = (e)=>{
+    e.preventDefault();
+    const form = e.target;
+    const email = form.email.value;
+    const password = form.password.value;
+   signIn(email,password)
+   .then(result=>{
+      const user = result.user;
+      console.log(user);
+    })
+    .catch((error) => {
+    const errorCode = error.code;
+    const errorMessage = error.message;
+    alert(errorMessage)
+  });
+  }
      return (
     <div className="py-30  flex items-center justify-center bg-gradient-to-b from-purple-600 to-white w-[90%] mx-auto my-6 rounded-2xl">
-      <div className="bg-white p-8 rounded-xl shadow-md  max-w-md">
+      <div className="bg-white p-8 rounded-xl shadow-md lg:w-full  max-w-md">
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-6">Welcome Back</h2>
-        <form className="space-y-5">
+        <form onSubmit={handleLogin} className="space-y-5">
           <div>
             <label className="block text-gray-700 font-medium mb-1">Email</label>
             <input
+            name='email'
               type="email"
               placeholder="you@example.com"
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
@@ -19,6 +38,7 @@ const Login = () => {
           <div>
             <label className="block text-gray-700 font-medium mb-1">Password</label>
             <input
+            name='password'
               type="password"
               placeholder="••••••••"
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
