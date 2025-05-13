@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useLoaderData, useParams } from 'react-router-dom';
+import swal from 'sweetalert';
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -68,8 +69,16 @@ const AppDetails = () => {
             <h1 className='text-md font-medium p-2 rounded-2xl'>{downloads}+<br />Downloads</h1>
             <button
               className={`btn btn-lg ${isInstalled ? 'bg-red-600' : 'bg-blue-600'} text-white`}
-              onClick={handleToggleInstall}
+              onClick={()=>{
+                handleToggleInstall();
+
+                {
+                isInstalled ?swal("the app has been uninstalled.", "!", "error"):swal("The app has been installed!", "Install succesfull!", "success") 
+              }
+              }
+              }
             >
+              
               {isInstalled ? 'Uninstall' : 'Install'}
             </button>
           </div>

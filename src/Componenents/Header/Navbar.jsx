@@ -66,11 +66,6 @@ const Navbar = () => {
             user ?
 
               <div className='flex gap-4 items-center'>
-                <div className="avatar avatar-online avatar-placeholder">
-                  <div className="bg-neutral text-neutral-content w-16 rounded-full">
-                    <span className="text-xl">{user.photo}</span>
-                  </div>
-                </div>
                 <button className="btn btn-lg bg-[#955FAF] text-white rounded-xl text-lg" onClick={() => {
                  handleLogout();
                 }}>

@@ -7,12 +7,13 @@ const auth = getAuth(app);
 const Authprovider = ({children}) => {
 
     const [user,setUser] = useState(null);
-
-    console.log(user);
+const [loading,setLoading] = useState(true);
+    console.log(loading,user);
 
     useEffect(()=>{
         const unSubscribe = onAuthStateChanged(auth,currentUser=>{
             setUser(currentUser)
+            setLoading(false)
         })
         return ()=>{
            unSubscribe();
@@ -24,9 +25,11 @@ const Authprovider = ({children}) => {
     }
 
     const signIn = (email,password)=>{
+        setLoading(true)
         return signInWithEmailAndPassword(auth,email,password)
     }
  const createUser =(email,password) =>{
+    setLoading(true)
     return createUserWithEmailAndPassword(auth,email,password)
  }
 
@@ -36,6 +39,8 @@ const Authprovider = ({children}) => {
         createUser,
         signIn,
         logOut,
+        loading,
+        setLoading,
     };
 
 
