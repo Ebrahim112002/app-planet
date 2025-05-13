@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../Provider/Authprovider';
-
+import { FcGoogle } from "react-icons/fc";
 const Login = () => {
   const { signIn, createUserwithgoogle } = useContext(AuthContext);
   const location = useLocation();
@@ -71,9 +71,9 @@ const Login = () => {
           <button
             type="button"
             onClick={handleGoogleLogin}
-            className="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 rounded-lg transition"
+            className=" flex items-center justify-center gap-5 w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 rounded-lg transition"
           >
-            Login With Google
+            <FcGoogle size={35} /> Login With Google
           </button>
 
           <p className="text-center text-gray-600 text-sm">
