@@ -1,9 +1,12 @@
 import React, { use } from 'react';
 import { AuthContext } from '../Provider/Authprovider';
+import { useLocation, useNavigate } from 'react-router';
 
 const Register = () => {
 
-const {createUser,setUser} = use(AuthContext);
+const {createUser,setUser,updateUser} = use(AuthContext);
+const location = useLocation();
+const navigate = useNavigate();
 
   const handleRegister = (e) => {
     e.preventDefault();
@@ -17,8 +20,16 @@ const {createUser,setUser} = use(AuthContext);
     createUser(email,password)
     .then(result=>{
       const user = result.user;
-      setUser(user);
-      console.log(user);
+      updateUser({displayName:name , photoURL : photo}).then(()=>{
+        
+        setUser({...user,displayName:name , photoURL : photo});
+         navigate(`${location.state? location.state : "/"}`)
+      }).catch((error) => {
+  console.log(error)
+ setUser(user);
+});
+      
+      // console.log(user);
     })
     .catch((error) => {
     // const errorCode = error.code;

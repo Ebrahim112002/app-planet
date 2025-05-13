@@ -49,9 +49,6 @@ const Navbar = () => {
             <div>
               <a className="btn btn-ghost text-xl">App-Planet</a>
             </div>
-            <div>
-              {user && user.email}
-            </div>
           </div>
 
         </div>
