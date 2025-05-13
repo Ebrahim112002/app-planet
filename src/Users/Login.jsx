@@ -2,6 +2,7 @@ import React, { useContext } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../Provider/Authprovider';
 import { FcGoogle } from "react-icons/fc";
+import { Helmet } from 'react-helmet-async';
 const Login = () => {
   const { signIn, createUserwithgoogle } = useContext(AuthContext);
   const location = useLocation();
@@ -38,6 +39,9 @@ const Login = () => {
 
   return (
     <div className="py-30 flex items-center justify-center bg-gradient-to-b from-purple-600 to-white w-[90%] mx-auto my-6 rounded-2xl">
+       <Helmet>
+                <title>App-planet || Login</title>
+             </Helmet>
       <div className="bg-white p-8 rounded-xl shadow-md lg:w-full max-w-md">
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-6">Welcome Back</h2>
         <form onSubmit={handleLogin} className="space-y-5">

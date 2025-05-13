@@ -1,8 +1,12 @@
 import React from 'react';
+import { Helmet } from 'react-helmet-async';
 
 const Feature = () => {
     return (
     <section className="bg-white py-20 px-6 lg:px-20">
+       <Helmet>
+                <title>App-planet || About</title>
+             </Helmet>
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-gray-800">Why Choose App Planet?</h2>

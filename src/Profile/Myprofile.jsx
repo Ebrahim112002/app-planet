@@ -1,6 +1,7 @@
 import React, { useState, useContext } from 'react';
 import { AuthContext } from '../Provider/Authprovider';
 import { useNavigate } from 'react-router';
+import { Helmet } from 'react-helmet-async';
 
 const Myprofile = () => {
   const { user, updateUser, setUser } = useContext(AuthContext);
@@ -32,6 +33,9 @@ const Myprofile = () => {
 
   return (
     <div className='my-10 py-10 px-4'>
+         <Helmet>
+                <title>App-planet || Profile</title>
+             </Helmet>
       {user ? (
         <div className="max-w-4xl mx-auto bg-white rounded-lg shadow-md p-6 flex flex-col md:flex-row md:items-start md:gap-10 gap-6">
           {/* Left: User Info */}

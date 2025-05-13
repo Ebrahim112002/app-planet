@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 import { AuthContext } from '../Provider/Authprovider';
 import { useLocation, useNavigate } from 'react-router';
+import { Helmet } from 'react-helmet-async';
 
 const Register = () => {
 
@@ -39,6 +40,9 @@ const navigate = useNavigate();
   }
   return (
     <div className="my-10 w-[90%] mx-auto rounded-2xl  flex items-center justify-center bg-gradient-to-b from-purple-600 to-white px-4 py-12">
+       <Helmet>
+                <title>App-planet || Register</title>
+             </Helmet>
       <div className="bg-white w-full max-w-md p-8 rounded-xl shadow-lg">
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-6">Create Your Account</h2>
         <form onSubmit={handleRegister} className="space-y-5">

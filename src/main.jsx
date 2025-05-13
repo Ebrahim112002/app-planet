@@ -10,14 +10,18 @@ import {
 import React from "react";
 import { router } from './Routes/Routes.jsx';
 import Authprovider from './Provider/Authprovider.jsx';
+import { HelmetProvider } from 'react-helmet-async';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Authprovider>
+    <HelmetProvider>
+       <Authprovider>
       <RouterProvider router={router} />
     </Authprovider>
+    </HelmetProvider>
+   
     
   </StrictMode>,
 )

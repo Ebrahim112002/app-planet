@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router';
 import Feature from './Feature';
+import { Helmet } from 'react-helmet-async';
 
 const AboutUs = () => {
     const [showMore, setShowMore] = useState(false);
@@ -12,7 +13,11 @@ const AboutUs = () => {
     };
 
     return (
+       
         <div className='w-[90%] mx-auto my-5'>
+             <Helmet>
+                <title>App-planet || About</title>
+             </Helmet>
             <section className="bg-gradient-to-b from-purple-600 to-white flex flex-wrap lg:place-content-center rounded-xl shadow-lg">
                 <div className="mx-auto w-screen max-w-screen-xl px-4 py-16 sm:px-6 sm:py-24 md:grid md:grid-cols-2 md:items-center md:gap-4 lg:px-8 lg:py-32">
 

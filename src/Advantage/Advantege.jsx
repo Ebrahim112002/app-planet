@@ -28,7 +28,7 @@ const Advantege = () => {
     <section className="bg-gradient-to-b from-white to-purple-50 py-12 px-6">
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-4xl font-bold mb-6 text-purple-700">
-          Why Choose <span className="text-black">App Planet?</span>
+          Advantage of  <span className="text-black">App Planet?</span>
         </h2>
         <p className="text-gray-600 mb-12 max-w-2xl mx-auto">
           Discover what sets us apart — we blend simplicity, security, and personalization to give you the ultimate app store experience.
