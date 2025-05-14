@@ -17,7 +17,7 @@ const Login = () => {
     signIn(email, password)
       .then(result => {
         const user = result.user;
-        console.log(user);
+        console.log(user)
         navigate(location.state || '/');
       })
       .catch((error) => {
@@ -29,7 +29,7 @@ const Login = () => {
     createUserwithgoogle()
       .then(result => {
         const user = result.user;
-        console.log(user);
+    console.log(user)
         navigate(location.state || '/');
       })
       .catch((error) => {

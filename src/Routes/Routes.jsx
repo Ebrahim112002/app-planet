@@ -22,7 +22,7 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
-        loader: () => fetch("/public/allData.json"),
+        loader: () => fetch("/allData.json"),
         hydrateFallbackElement:<Loading></Loading>,
         element: <Home />
       },
@@ -32,7 +32,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "appdetails/:id",
-        loader: () => fetch("/public/allData.json"),
+        loader: () => fetch("/allData.json"),
         hydrateFallbackElement:<Loading></Loading>,
         element: (
           <Privateroute>

@@ -9,7 +9,7 @@ const Education = () => {
         const [produc, setProduc] = useState(false)
 
         const displayAllProduc = produc ? data : data.slice(0,4);
-        // console.log(data)
+       
         const sortedData = [...displayAllProduc].sort((a, b) => b.rating - a.rating);
         return (
             <div>
