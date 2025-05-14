@@ -11,15 +11,19 @@ import AboutUs from "../About/AboutUs";
 import Register from "../Users/Register";
 import Login from "../Users/Login";
 import Privateroute from "../Provider/Privateroute";
+import Error from "../Error/Error";
+import Loading from "../Provider/Loading";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     element: <Root />,
+    errorElement:<Error></Error>,
     children: [
       {
         index: true,
         loader: () => fetch("/public/allData.json"),
+        hydrateFallbackElement:<Loading></Loading>,
         element: <Home />
       },
       {
@@ -29,6 +33,7 @@ export const router = createBrowserRouter([
       {
         path: "appdetails/:id",
         loader: () => fetch("/public/allData.json"),
+        hydrateFallbackElement:<Loading></Loading>,
         element: (
           <Privateroute>
             <Appdetails />
